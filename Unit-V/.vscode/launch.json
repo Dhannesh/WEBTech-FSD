@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-LearnServletApplication<learn-servlet>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.wp.learn_servlet.LearnServletApplication",
+      "projectName": "learn-servlet",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
