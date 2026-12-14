@@ -1,16 +1,15 @@
-<%--
-  Created by IntelliJ IDEA.
-  User: Administrator
-  Date: 12/14/2026
-  Time: 8:58 PM
-  To change this template use File | Settings | File Templates.
---%>
-<%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
   <head>
-    <title>$Title$</title>
+    <title>Student Details</title>
   </head>
   <body>
-  $END$
+    <h2>Student Details</h2>
+    <%
+        String name = request.getParameter("studentName");
+        String roll = request.getParameter("rollNumber");
+    %>
+    Name: <%= name %>
+    <br/>
+    Roll Number: <%= roll %>
   </body>
 </html>
